@@ -70,7 +70,7 @@ make test
 make run
 ```
 
-`make run` serves the landing page and API at http://127.0.0.1:8090 (not 8080, which
+Build the frontend first (`npm run build` in `../frontend`). `make run` serves the built landing page and API at http://127.0.0.1:8090 (not 8080, which
 the server default uses) and
 stores data in `backend/rulda.db` (git-ignored).
 
@@ -87,7 +87,8 @@ On the server (amd64 Linux with systemd), from a checkout of the repo:
 ```bash
 cd backend && make build
 sudo install -m 0755 bin/rulda-api /usr/local/bin/rulda-api
-sudo mkdir -p /usr/local/share/rulda && sudo cp -r ../frontend /usr/local/share/rulda/
+(cd ../frontend && npm ci && npm run build)
+sudo mkdir -p /usr/local/share/rulda/frontend && sudo cp -r ../frontend/dist/. /usr/local/share/rulda/frontend/
 sudo install -m 0644 deploy/rulda.sysusers.conf /usr/lib/sysusers.d/rulda.conf
 sudo systemd-sysusers
 sudo install -d -m 0755 /etc/rulda

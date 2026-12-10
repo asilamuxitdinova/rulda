@@ -1,0 +1,116 @@
+/* Design tokens. The palette borrows from the road: night asphalt, signal
+   yellow, traffic-light green and coral, sky blue for the main-road car. */
+:root {
+  --night: #0d1530;
+  --night-2: #17234d;
+  --night-3: #24346b;
+  --sun: #ffc93c;
+  --sun-soft: #fff1c7;
+  --coral: #ff6b5b;
+  --coral-soft: #ffe3df;
+  --mint: #1fc99a;
+  --mint-soft: #d8f7ec;
+  --sky: #4d9fff;
+  --sky-soft: #e1eeff;
+  --grape: #8b6cff;
+  --paper: #fffaf1;
+  --white: #ffffff;
+  --ink: #111729;
+  --ink-2: #444c63;
+  --ink-3: #7a8199;
+  --line: #ebe5d8;
+
+  --font-display: "Bricolage Grotesque", "Manrope", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 18px 40px -18px rgba(13, 21, 48, .35), 0 4px 10px rgba(13, 21, 48, .06);
+  --shadow-pop: 6px 6px 0 var(--ink);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  /* clip, not hidden: hidden still lets scripts and focus scroll sideways */
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+p { margin: 0; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+
+.container { width: min(1160px, 100% - 40px); margin-inline: auto; }
+
+.section { padding: clamp(72px, 10vw, 120px) 0; position: relative; }
+
+.section-title {
+  font-size: clamp(2rem, 4.4vw, 3.25rem);
+  font-weight: 800;
+  max-width: 18ch;
+}
+
+.kicker {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.kicker::before {
+  content: ""; width: 12px; height: 12px; border-radius: 3px;
+  background: currentColor; transform: rotate(45deg);
+}
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Buttons */
+.btn {
+  --btn-bg: var(--ink);
+  --btn-fg: var(--white);
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 15px 26px;
+  border-radius: 999px;
+  border: 2.5px solid var(--ink);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-weight: 800; font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 0 0 var(--ink);
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn:hover { transform: translate(-3px, -3px); box-shadow: 4px 4px 0 var(--ink); }
+.btn:active { transform: translate(0, 0); box-shadow: 0 0 0 var(--ink); }
+.btn-sun { --btn-bg: var(--sun); --btn-fg: var(--ink); }
+.btn-ghost { --btn-bg: transparent; --btn-fg: var(--ink); }
+.btn-small { padding: 10px 18px; font-size: .92rem; }
+.btn:disabled { opacity: .6; cursor: wait; transform: none; box-shadow: none; }
+
+:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; border-radius: 6px; }
+
+/* Reveal on scroll (see composables/useReveal.js) */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}

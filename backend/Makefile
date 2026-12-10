@@ -12,7 +12,7 @@ test:
 
 # Local development: API and landing page on http://127.0.0.1:8090
 run:
-	RULDA_ADDR=127.0.0.1:8090 RULDA_DB_PATH=rulda.db RULDA_FRONTEND_DIR=../frontend go run ./cmd/rulda-api
+	RULDA_ADDR=127.0.0.1:8090 RULDA_DB_PATH=rulda.db RULDA_FRONTEND_DIR=../frontend/dist go run ./cmd/rulda-api
 
 clean:
 	rm -rf bin
