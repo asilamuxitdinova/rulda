@@ -1,0 +1,50 @@
+# Install as /etc/systemd/system/rulda-api.service (see backend/README.md).
+[Unit]
+Description=Rulda API (pilot sign-ups and landing page)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=rulda
+Group=rulda
+EnvironmentFile=/etc/rulda/rulda-api.env
+ExecStart=/usr/local/bin/rulda-api
+
+# systemd creates /var/lib/rulda, owned by the rulda user, for the database.
+StateDirectory=rulda
+StateDirectoryMode=0700
+UMask=0077
+
+Restart=on-failure
+RestartSec=2s
+TimeoutStopSec=15s
+
+# Hardening: the service can write only to its state directory and can't
+# gain privileges. `systemd-analyze security rulda-api` scores these.
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources
+
+[Install]
+WantedBy=multi-user.target
