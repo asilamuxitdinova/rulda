@@ -3,6 +3,7 @@ import { onBeforeUnmount, onMounted, ref } from "vue";
 import BrandMark from "./BrandMark.vue";
 
 const links = [
+  { href: "#/learn", label: "Lessons" },
   { href: "#how", label: "How it works" },
   { href: "#compare", label: "Why Rulda" },
   { href: "#pricing", label: "Pricing" },

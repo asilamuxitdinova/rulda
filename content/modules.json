@@ -1,0 +1,11 @@
+[
+  {"id":"m00","order":0,"title":{"uz":"Imtihon bilan tanishuv","en":"Exam orientation"},"week":"1","lessons":["m00-l01"]},
+  {"id":"m01","order":1,"title":{"uz":"Umumiy qoidalar va atamalar","en":"General rules and terms"},"week":"1","lessons":["m01-l01","m01-l02","m01-l03","m01-l04"]},
+  {"id":"m02","order":2,"title":{"uz":"Yo'l belgilari","en":"Road signs"},"week":"1-2","lessons":["m02-l01","m02-l02","m02-l03","m02-l04","m02-l05","m02-l06"]},
+  {"id":"m03","order":3,"title":{"uz":"Yo'l chiziqlari va signallar","en":"Markings and signals"},"week":"2","lessons":["m03-l01","m03-l02","m03-l03","m03-l04"]},
+  {"id":"m04","order":4,"title":{"uz":"Ustuvorlik va chorrahalar","en":"Priority and intersections"},"week":"2-3","lessons":["m04-l01","m04-l02","m04-l03","m04-l04"]},
+  {"id":"m05","order":5,"title":{"uz":"Tezlik, quvib o'tish, masofa, to'xtash","en":"Speed, overtaking, distance, stopping"},"week":"3","lessons":["m05-l01","m05-l02","m05-l03","m05-l04"]},
+  {"id":"m06","order":6,"title":{"uz":"Maxsus holatlar","en":"Special situations"},"week":"3-4","lessons":["m06-l01","m06-l02","m06-l03","m06-l04"]},
+  {"id":"m07","order":7,"title":{"uz":"Avtomobil, xavfsizlik va jarimalar","en":"Vehicle, safety and penalties"},"week":"4","lessons":["m07-l01","m07-l02","m07-l03","m07-l04"]},
+  {"id":"m08","order":8,"title":{"uz":"Sinov imtihonlari va takrorlash","en":"Mock exams and review"},"week":"4","lessons":[]}
+]

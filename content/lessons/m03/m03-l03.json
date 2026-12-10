@@ -1,0 +1,212 @@
+{
+  "id": "m03-l03",
+  "module": "m03",
+  "order": 3,
+  "minutes": 12,
+  "title": { "uz": "Svetofor signallari", "en": "Traffic light signals" },
+  "ruleRefs": [
+    {
+      "clause": null,
+      "verified": false,
+      "topic": { "uz": "Svetofor signallarining ma'nosi", "en": "Meaning of traffic light signals" }
+    },
+    {
+      "clause": null,
+      "verified": false,
+      "topic": { "uz": "Taqiqlovchi signalda to'xtash joyi", "en": "Where to stop on a prohibiting signal" }
+    },
+    {
+      "clause": null,
+      "verified": false,
+      "topic": { "uz": "Tartibga soluvchi signallarining svetofordan ustunligi", "en": "Traffic controller signals override traffic lights" }
+    }
+  ],
+  "steps": {
+    "hook": {
+      "scene": { "type": "light", "state": "yellow" },
+      "text": {
+        "uz": "Sariq chiroq yondi. Ko'p haydovchilar buni \"tezroq o'tib ol\" deb tushunadi. Aslida sariq — bu taqiq. Faqat bitta istisno bor, va aynan u imtihonda tez-tez so'raladi.",
+        "en": "The light turns yellow. Many drivers read that as \"hurry through\". In fact yellow means stop. There is just one exception, and it comes up in the exam a lot."
+      }
+    },
+    "teach": [
+      {
+        "heading": { "uz": "Uchta chiroq, yuqoridan pastga", "en": "Three lights, top to bottom" },
+        "scene": { "type": "light", "state": "green" },
+        "body": {
+          "uz": "Oddiy svetoforda chiroqlar tik joylashgan: yuqorida qizil, o'rtada sariq, pastda yashil. Rang ko'rinmay qolsa ham (masalan, quyosh tushganda), joylashuvidan qaysi signal yonganini bilish mumkin.",
+          "en": "On a standard traffic light the lights are stacked: red on top, yellow in the middle, green at the bottom. Even if the colour is hard to see (in low sun, say), the position tells you which signal is on."
+        },
+        "points": [
+          { "uz": "Yashil — harakatlanishga ruxsat.", "en": "Green — you may go." },
+          { "uz": "Qizil — harakatlanish taqiqlanadi.", "en": "Red — you must not go." }
+        ]
+      },
+      {
+        "heading": { "uz": "Sariq: taqiq, bitta istisno bilan", "en": "Yellow: stop, with one exception" },
+        "scene": { "type": "light", "state": "yellow" },
+        "body": {
+          "uz": "Sariq signal harakatni taqiqlaydi va signal almashishidan ogohlantiradi. Istisno: sariq yonganda siz to'xtash chizig'iga shunchalik yaqin bo'lsangizki, faqat favqulodda tormozlash bilan to'xtay olasiz — bunday holda harakatni davom ettirishingiz mumkin.",
+          "en": "Yellow prohibits movement and warns that the signal is about to change. The exception: if yellow comes on when you are so close to the stop line that you could only stop by braking hard in an emergency, you may carry on."
+        }
+      },
+      {
+        "heading": { "uz": "Miltillovchi va birgalikdagi signallar", "en": "Flashing and combined signals" },
+        "scene": { "type": "light", "state": "redyellow" },
+        "body": {
+          "uz": "Ba'zan svetofor ikki chiroqni birga yoqadi yoki chiroq miltillaydi. Har birining o'z ma'nosi bor.",
+          "en": "Sometimes the light shows two lamps together, or a lamp flashes. Each has its own meaning."
+        },
+        "points": [
+          { "uz": "Qizil + sariq birga — hali taqiq, tez orada yashil yonadi. Tayyorlaning, lekin yurmang.", "en": "Red + yellow together — still stop; green is coming. Get ready, but don't move." },
+          { "uz": "Miltillovchi yashil — ruxsat, lekin vaqt tugayapti, tez orada taqiq.", "en": "Flashing green — you may go, but time is running out; a stop signal is coming." },
+          { "uz": "Miltillovchi sariq — chorraha tartibga solinmagan. Belgilar va ustuvorlik qoidalari bo'yicha harakatlaning.", "en": "Flashing yellow — the intersection is unregulated. Follow the signs and priority rules." }
+        ]
+      },
+      {
+        "heading": { "uz": "Qo'shimcha seksiya: yashil strelka", "en": "The extra section: green arrow" },
+        "scene": { "type": "light", "state": "red", "arrow": "on" },
+        "body": {
+          "uz": "Ba'zi svetoforlarda yon tomonda strelkali qo'shimcha seksiya bo'ladi. Strelka yonsa, asosiy signal qizil bo'lsa ham, strelka yo'nalishida yurish mumkin — lekin boshqa yo'nalishlardan kelayotgan transport vositalariga yo'l berib. Qo'shimcha seksiya o'chiq bo'lsa, shu yo'nalishda yurish taqiqlanadi.",
+          "en": "Some traffic lights have an extra side section with an arrow. When the arrow is lit you may go in its direction even on a main red light — but you must give way to vehicles coming from other directions. When the extra section is off, that direction is closed."
+        }
+      },
+      {
+        "heading": { "uz": "Qayerda to'xtash kerak", "en": "Where to stop" },
+        "body": {
+          "uz": "Taqiqlovchi signalda to'xtash chizig'i oldida to'xtang. Chiziq bo'lmasa — chorrahada kesishayotgan qatnov qismidan oldin, piyodalarga xalaqit bermasdan. Ruxsat beruvchi signalda chorrahaga kirgan bo'lsangiz, chiqishdagi signallardan qat'i nazar, mo'ljallangan yo'nalishda chorrahadan chiqing.",
+          "en": "On a stop signal, stop before the stop line. With no line, stop before the crossing carriageway at the intersection, without blocking pedestrians. If you entered the intersection on a go signal, leave it in your intended direction whatever the lights at the exit show."
+        }
+      },
+      {
+        "heading": { "uz": "Yashil — bu \"qara, keyin yur\"", "en": "Green means \"look, then go\"" },
+        "body": {
+          "uz": "Yashil chiroq yo'l bo'sh degani emas. Burilayotganda siz burilayotgan yo'lni kesib o'tayotgan piyodalarga yo'l berasiz. Chapga burilayotganda qarama-qarshi yo'nalishdan to'g'riga yoki o'ngga ketayotganlarga yo'l berasiz. Agar chorrahada tartibga soluvchi turgan bo'lsa, uning signallari svetofordan ustun.",
+          "en": "A green light doesn't mean the road is clear. When turning, give way to pedestrians crossing the road you turn into. When turning left, give way to oncoming traffic going straight or right. If a traffic controller is directing the intersection, their signals override the lights."
+        }
+      }
+    ],
+    "example": {
+      "id": "m03-l03-ex",
+      "scene": { "type": "light", "state": "yellow" },
+      "prompt": {
+        "uz": "Siz to'xtash chizig'idan 60 metr uzoqdasiz va bemalol to'xtay olasiz. Sariq yondi. Nima qilasiz?",
+        "en": "You're 60 metres from the stop line and can stop comfortably. The light turns yellow. What do you do?"
+      },
+      "options": [
+        { "text": { "uz": "Tezlikni oshirib, o'tib olaman", "en": "Speed up and get through" }, "correct": false, "why": { "uz": "Sariq — taqiq. Istisno faqat to'xtash uchun favqulodda tormozlash kerak bo'lganda.", "en": "Yellow means stop. The exception is only when stopping would need emergency braking." } },
+        { "text": { "uz": "To'xtash chizig'i oldida to'xtayman", "en": "Stop before the stop line" }, "correct": true, "why": { "uz": "To'g'ri: bemalol to'xtay olsangiz, to'xtashingiz shart.", "en": "Right: if you can stop safely, you must stop." } },
+        { "text": { "uz": "Bir xil tezlikda davom etaman", "en": "Carry on at the same speed" }, "correct": false, "why": { "uz": "Sariq ostida davom etish faqat yaqin bo'lib, xavfsiz to'xtay olmasangiz mumkin.", "en": "Continuing on yellow is allowed only if you're too close to stop safely." } }
+      ],
+      "walkthrough": {
+        "uz": "Ikki savol bering: 1) sariq yondimi? Ha — demak, umumiy qoida \"to'xta\". 2) Favqulodda tormozlashsiz to'xtay olamanmi? 60 metr — bemalol. Demak, istisno ishlamaydi va to'xtash kerak.",
+        "en": "Ask two questions: 1) Is it yellow? Yes — so the default is \"stop\". 2) Can I stop without emergency braking? At 60 metres, easily. So the exception doesn't apply and you must stop."
+      }
+    },
+    "practice": [
+      {
+        "id": "m03-l03-q01",
+        "scene": { "type": "light", "state": "redyellow" },
+        "prompt": { "uz": "Qizil va sariq birga yondi. Yurish mumkinmi?", "en": "Red and yellow are lit together. May you go?" },
+        "options": [
+          { "text": { "uz": "Ha, sariq yonganligi uchun", "en": "Yes, because yellow is on" }, "correct": false, "why": { "uz": "Qizil hali yonib turibdi — harakat taqiqlangan.", "en": "Red is still on — movement is prohibited." } },
+          { "text": { "uz": "Yo'q, yashilni kutish kerak", "en": "No, wait for green" }, "correct": true, "why": { "uz": "To'g'ri: qizil + sariq — tez orada yashil bo'ladi, lekin hozircha taqiq.", "en": "Right: red + yellow means green is coming, but for now it's still stop." } },
+          { "text": { "uz": "Faqat o'ngga burilish mumkin", "en": "Only a right turn is allowed" }, "correct": false, "why": { "uz": "Qo'shimcha strelka yo'q, demak hech qaysi yo'nalishda yurish mumkin emas.", "en": "There's no extra arrow, so no direction is open." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q02",
+        "scene": { "type": "light", "state": "flashgreen" },
+        "prompt": { "uz": "Yashil chiroq miltillay boshladi. Bu nimani anglatadi?", "en": "The green light starts flashing. What does it mean?" },
+        "options": [
+          { "text": { "uz": "Svetofor buzilgan", "en": "The light is broken" }, "correct": false, "why": { "uz": "Buzilgan svetofor odatda sariq miltillaydi yoki o'chadi. Yashil miltillashi — oddiy signal.", "en": "A faulty light usually flashes yellow or goes dark. Flashing green is a normal signal." } },
+          { "text": { "uz": "Ruxsat, lekin tez orada taqiqlovchi signal yonadi", "en": "You may go, but a stop signal is about to come on" }, "correct": true, "why": { "uz": "To'g'ri: yashil vaqti tugayapti, to'xtashga tayyor bo'ling.", "en": "Right: green time is ending; be ready to stop." } },
+          { "text": { "uz": "Faqat piyodalar yurishi mumkin", "en": "Only pedestrians may go" }, "correct": false, "why": { "uz": "Bu transport svetofori. Miltillovchi yashil sizga ham ruxsat beradi.", "en": "This is a vehicle light. Flashing green still lets you go." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q03",
+        "scene": { "type": "light", "state": "yellow" },
+        "prompt": { "uz": "Sariq yonganda siz to'xtash chizig'idan bir necha metr narida edingiz va faqat keskin tormozlash bilan to'xtay olardingiz. Nima qilasiz?", "en": "Yellow comes on when you're a few metres from the stop line and could only stop by braking hard. What do you do?" },
+        "options": [
+          { "text": { "uz": "Keskin tormozlab, to'xtayman", "en": "Brake hard and stop" }, "correct": false, "why": { "uz": "Keskin tormozlash orqangizdagi mashina bilan to'qnashuvga olib kelishi mumkin. Qoida aynan shu holat uchun istisno beradi.", "en": "Hard braking can cause the car behind to hit you. The rule gives an exception for exactly this case." } },
+          { "text": { "uz": "Ehtiyotkorlik bilan harakatni davom ettiraman", "en": "Carry on carefully" }, "correct": true, "why": { "uz": "To'g'ri: favqulodda tormozlashsiz to'xtay olmasangiz, davom etish mumkin.", "en": "Right: if you can't stop without emergency braking, you may continue." } },
+          { "text": { "uz": "Orqaga qaytaman", "en": "Reverse back" }, "correct": false, "why": { "uz": "Chorraha oldida orqaga yurish xavfli va noto'g'ri.", "en": "Reversing at an intersection is dangerous and wrong." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q04",
+        "scene": { "type": "light", "state": "flashyellow" },
+        "prompt": { "uz": "Chorrahadagi svetofor sariq rangda miltillayapti. Qanday harakatlanasiz?", "en": "The intersection's light is flashing yellow. How do you proceed?" },
+        "options": [
+          { "text": { "uz": "Yashil yonguncha kutaman", "en": "Wait for green" }, "correct": false, "why": { "uz": "Miltillovchi sariqda yashil yonmaydi — chorraha tartibga solinmagan.", "en": "No green will come — a flashing yellow means the intersection is unregulated." } },
+          { "text": { "uz": "Belgilar va ustuvorlik qoidalariga ko'ra", "en": "By the signs and the priority rules" }, "correct": true, "why": { "uz": "To'g'ri: chorrahani tartibga solinmagan deb hisoblang.", "en": "Right: treat it as an unregulated intersection." } },
+          { "text": { "uz": "Men doim birinchi o'taman", "en": "I always go first" }, "correct": false, "why": { "uz": "Miltillovchi sariq ustunlik bermaydi, faqat ehtiyot bo'lishni eslatadi.", "en": "Flashing yellow gives no priority; it only tells you to take care." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q05",
+        "scene": { "type": "light", "state": "red", "arrow": "on" },
+        "prompt": { "uz": "Asosiy signal qizil, o'ng tomondagi qo'shimcha seksiyada yashil strelka yonib turibdi. O'ngga burilish mumkinmi?", "en": "The main signal is red, and the extra right-hand section shows a green arrow. May you turn right?" },
+        "options": [
+          { "text": { "uz": "Yo'q, qizil yonib turibdi", "en": "No, the light is red" }, "correct": false, "why": { "uz": "Strelka qizil bo'lsa ham o'z yo'nalishida yurishga ruxsat beradi.", "en": "The arrow opens its own direction even when the main light is red." } },
+          { "text": { "uz": "Ha, boshqa yo'nalishlardan kelayotganlarga yo'l berib", "en": "Yes, giving way to traffic from other directions" }, "correct": true, "why": { "uz": "To'g'ri: strelka bo'yicha yurganda boshqa yo'nalishdagilarga yo'l berasiz.", "en": "Right: on the arrow you give way to traffic from other directions." } },
+          { "text": { "uz": "Ha, va menda ustunlik bor", "en": "Yes, and I have priority" }, "correct": false, "why": { "uz": "Strelka ustunlik bermaydi: boshqalarga yo'l berish shart.", "en": "The arrow gives no priority: you must give way to others." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q06",
+        "scene": { "type": "light", "state": "red" },
+        "prompt": { "uz": "Qizil yondi, lekin to'xtash chizig'i yo'q. Chorrahada qayerda to'xtaysiz?", "en": "The light is red but there's no stop line. Where do you stop at the intersection?" },
+        "options": [
+          { "text": { "uz": "Svetofor ustunining ostida", "en": "Right under the traffic light pole" }, "correct": false, "why": { "uz": "Ustun ko'pincha chorraha ichida yoki piyodalar o'tish joyidan keyin turadi.", "en": "The pole often stands inside the junction or past the crossing." } },
+          { "text": { "uz": "Kesishayotgan qatnov qismidan oldin, piyodalarga xalaqit bermasdan", "en": "Before the crossing carriageway, without blocking pedestrians" }, "correct": true, "why": { "uz": "To'g'ri: chorrahaga kirmang va piyodalar yo'lini to'smang.", "en": "Right: don't enter the junction and don't block the pedestrians' path." } },
+          { "text": { "uz": "Chorraha markazida", "en": "In the middle of the intersection" }, "correct": false, "why": { "uz": "Qizilda chorrahaga kirish taqiqlanadi.", "en": "Entering the intersection on red is prohibited." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q07",
+        "scene": { "type": "light", "state": "green" },
+        "prompt": { "uz": "Yashilda chapga burilyapsiz. Qarama-qarshi yo'nalishdan mashina to'g'riga kelyapti. Kim birinchi?", "en": "You're turning left on green. A car is coming straight towards you from the opposite direction. Who goes first?" },
+        "options": [
+          { "text": { "uz": "Men, chunki menga yashil", "en": "Me, because I have green" }, "correct": false, "why": { "uz": "Unga ham yashil. Chapga burilayotgan haydovchi yo'l beradi.", "en": "They have green too. The driver turning left gives way." } },
+          { "text": { "uz": "Qarama-qarshidagi mashina", "en": "The oncoming car" }, "correct": true, "why": { "uz": "To'g'ri: chapga burilganda to'g'riga va o'ngga ketayotgan qarama-qarshi transportga yo'l berasiz.", "en": "Right: turning left, you give way to oncoming traffic going straight or right." } },
+          { "text": { "uz": "Kim tezroq bo'lsa", "en": "Whoever is faster" }, "correct": false, "why": { "uz": "Tezlik ustunlik bermaydi. Qoida aniq: chapga buriluvchi yo'l beradi.", "en": "Speed gives no priority. The rule is clear: the left-turner gives way." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q08",
+        "prompt": { "uz": "Oddiy tik svetoforda qizil chiroq qayerda joylashgan?", "en": "On a standard vertical traffic light, where is the red lamp?" },
+        "options": [
+          { "text": { "uz": "Yuqorida", "en": "On top" }, "correct": true, "why": { "uz": "To'g'ri: qizil yuqorida, sariq o'rtada, yashil pastda.", "en": "Right: red on top, yellow in the middle, green at the bottom." } },
+          { "text": { "uz": "O'rtada", "en": "In the middle" }, "correct": false, "why": { "uz": "O'rtada sariq bo'ladi.", "en": "The middle one is yellow." } },
+          { "text": { "uz": "Pastda", "en": "At the bottom" }, "correct": false, "why": { "uz": "Pastda yashil bo'ladi.", "en": "The bottom one is green." } }
+        ]
+      },
+      {
+        "id": "m03-l03-q09",
+        "scene": { "type": "light", "state": "green" },
+        "prompt": { "uz": "Svetoforda yashil, lekin chorrahadagi tartibga soluvchi sizga to'xtashni ko'rsatyapti. Nima qilasiz?", "en": "The light is green, but the traffic controller at the intersection signals you to stop. What do you do?" },
+        "options": [
+          { "text": { "uz": "Svetoforga bo'ysunaman — yuraman", "en": "Obey the light and go" }, "correct": false, "why": { "uz": "Tartibga soluvchining signallari svetofordan ustun.", "en": "The traffic controller's signals override the lights." } },
+          { "text": { "uz": "Tartibga soluvchiga bo'ysunaman — to'xtayman", "en": "Obey the controller and stop" }, "correct": true, "why": { "uz": "To'g'ri: tartibga soluvchi vaziyatni ko'rib turibdi va uning ko'rsatmasi ustun.", "en": "Right: the controller sees the situation and their instruction wins." } },
+          { "text": { "uz": "Sekin yuraman", "en": "Go slowly" }, "correct": false, "why": { "uz": "\"To'xta\" degan signal sekin yurishni emas, to'xtashni bildiradi.", "en": "A stop signal means stop, not go slowly." } }
+        ]
+      }
+    ],
+    "memoryAid": {
+      "phrase": { "uz": "Sariq — \"shoshilma\", \"tezla\" emas", "en": "Yellow means \"slow down\", not \"speed up\"" },
+      "text": {
+        "uz": "Sariqda faqat bitta holatda davom etasiz: to'xtash uchun keskin tormoz kerak bo'lsa. Strelka yo'l ochadi, lekin ustunlik bermaydi. Tartibga soluvchi esa hammasidan ustun.",
+        "en": "On yellow you carry on in one case only: when stopping would need hard braking. An arrow opens the way but gives no priority. And the traffic controller outranks everything."
+      }
+    },
+    "recap": [
+      { "uz": "Qizil — taqiq; qizil + sariq — hali taqiq, yashilga tayyorlan.", "en": "Red — stop; red + yellow — still stop, get ready for green." },
+      { "uz": "Sariq — taqiq, istisno: favqulodda tormozlashsiz to'xtay olmasangiz.", "en": "Yellow — stop, unless you can't stop without emergency braking." },
+      { "uz": "Miltillovchi yashil — vaqt tugayapti; miltillovchi sariq — tartibga solinmagan chorraha.", "en": "Flashing green — time is running out; flashing yellow — unregulated intersection." },
+      { "uz": "Yashil strelka bo'yicha yurganda boshqalarga yo'l berasiz.", "en": "On a green arrow you give way to everyone else." },
+      { "uz": "Tartibga soluvchining signallari svetofordan ustun.", "en": "A traffic controller's signals override the lights." }
+    ]
+  }
+}

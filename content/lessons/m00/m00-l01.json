@@ -1,0 +1,187 @@
+{
+  "id": "m00-l01",
+  "module": "m00",
+  "order": 1,
+  "minutes": 12,
+  "title": { "uz": "Imtihon qanday o'tadi", "en": "How the exam works" },
+  "ruleRefs": [
+    {
+      "clause": null,
+      "verified": false,
+      "topic": {
+        "uz": "Nazariy imtihon tartibi: savollar soni, vaqt, o'tish bali",
+        "en": "Theory exam procedure: number of questions, time, pass mark"
+      }
+    }
+  ],
+  "steps": {
+    "hook": {
+      "text": {
+        "uz": "20 ta savol. 25 daqiqa. Ikki xato qilsangiz ham o'tasiz. Uchinchi xato esa qayta topshirish va yana 1,6 million so'm degani. Keling, imtihonni avval tushunib olaylik, keyin unga tayyorlanamiz.",
+        "en": "20 questions. 25 minutes. You can make two mistakes and still pass. A third means a retake and another 1.6 million so'm. Let's understand the exam first, then prepare for it."
+      }
+    },
+    "teach": [
+      {
+        "heading": { "uz": "Imtihon formati", "en": "The exam format" },
+        "body": {
+          "uz": "Nazariy imtihon kompyuterda topshiriladi. Har bir savolda bir nechta javob bor, ulardan faqat bittasi to'g'ri. Ko'p savollarda rasm bo'ladi: chorraha, belgi yoki yo'l vaziyati.",
+          "en": "The theory exam is taken on a computer. Each question has several answers and only one is correct. Many questions come with a picture: an intersection, a sign or a road situation."
+        },
+        "points": [
+          { "uz": "20 ta savol", "en": "20 questions" },
+          { "uz": "25 daqiqa", "en": "25 minutes" },
+          { "uz": "O'tish uchun kamida 18 ta to'g'ri javob", "en": "At least 18 correct answers to pass" }
+        ]
+      },
+      {
+        "heading": { "uz": "Xatoning narxi", "en": "What a mistake costs" },
+        "body": {
+          "uz": "Birinchi urinish taxminan 1,5 million so'm turadi. Har bir qayta topshirish esa yana taxminan 1,6 million so'm. Shuning uchun maqsad shunchaki savollarni yodlash emas, balki qoidani tushunish: yangi rasm chiqsa ham, to'g'ri javobni topa olishingiz kerak.",
+          "en": "The first attempt costs about 1.5 million so'm. Every retake costs about 1.6 million so'm more. So the goal is not to memorise questions but to understand the rule, so you can answer even when the picture is new."
+        }
+      },
+      {
+        "heading": { "uz": "Mustaqil tayyorlanish", "en": "Studying on your own" },
+        "body": {
+          "uz": "2026-yil 1-fevraldan boshlab nazariyani mustaqil o'rganish mumkin. Bu erkinlik, lekin mas'uliyat ham: kim tushuntiradi, kim tekshiradi, kim xatolaringizni ko'rsatadi? Rulda aynan shu bo'shliqni to'ldiradi.",
+          "en": "Since 1 February 2026 you may study the theory on your own. That is freedom, but also responsibility: who explains, who checks, who shows you your mistakes? Rulda fills exactly that gap."
+        }
+      },
+      {
+        "heading": { "uz": "Rulda kursi qanday tuzilgan", "en": "How the Rulda course is built" },
+        "body": {
+          "uz": "Kurs 4 haftaga mo'ljallangan: 9 ta modul va 31 ta dars. Har bir dars taxminan 12 daqiqa va 6 qadamdan iborat. Har bir modul oxirida 10 savollik test bor. Oxirgi modul — 20 savollik sinov imtihonlari, xuddi haqiqiysidek.",
+          "en": "The course is planned for 4 weeks: 9 modules and 31 lessons. Each lesson takes about 12 minutes and has 6 steps. Every module ends with a 10-question quiz. The last module is 20-question mock exams, just like the real one."
+        },
+        "points": [
+          { "uz": "Qiziqtirish — nima uchun bu muhim", "en": "Hook — why it matters" },
+          { "uz": "Tushuntirish — qoidaning o'zi", "en": "Teach — the rule itself" },
+          { "uz": "Misol — bitta savol, to'liq tahlil bilan", "en": "Example — one question, fully worked" },
+          { "uz": "Mashq — o'zingiz yechasiz", "en": "Practice — you solve them" },
+          { "uz": "Eslab qolish — qisqa ibora", "en": "Memory aid — a short phrase" },
+          { "uz": "Xulosa — eng asosiysi", "en": "Recap — the essentials" }
+        ]
+      },
+      {
+        "heading": { "uz": "Vaqtni boshqarish", "en": "Managing your time" },
+        "body": {
+          "uz": "25 daqiqani 20 savolga bo'lsak, har biriga taxminan 75 soniya to'g'ri keladi. Bu yetarli, agar bitta savolga yopishib qolmasangiz. Savolni oxirigacha o'qing, rasmga o'z mashinangiz o'rnidan qarang, noto'g'ri javoblarni chiqarib tashlang.",
+          "en": "25 minutes over 20 questions is about 75 seconds each. That is enough if you don't get stuck on one question. Read the whole question, look at the picture from your own car's point of view, and rule out the wrong answers."
+        }
+      }
+    ],
+    "example": {
+      "id": "m00-l01-ex",
+      "prompt": {
+        "uz": "Imtihonda nechta xato qilib, baribir o'tish mumkin?",
+        "en": "How many mistakes can you make in the exam and still pass?"
+      },
+      "options": [
+        { "text": { "uz": "Bitta ham emas", "en": "None" }, "correct": false, "why": { "uz": "Unchalik qattiq emas: 20 tadan 18 tasi to'g'ri bo'lsa yetarli.", "en": "It is not that strict: 18 of 20 correct is enough." } },
+        { "text": { "uz": "Ikkita", "en": "Two" }, "correct": true, "why": { "uz": "20 − 18 = 2. Ikkita xato mumkin, uchinchisi — qayta topshirish.", "en": "20 − 18 = 2. Two mistakes are allowed; the third means a retake." } },
+        { "text": { "uz": "Beshta", "en": "Five" }, "correct": false, "why": { "uz": "Beshta xato bilan 15 ta to'g'ri javob qoladi, bu 18 dan kam.", "en": "Five mistakes leaves 15 correct, which is below 18." } }
+      ],
+      "walkthrough": {
+        "uz": "O'tish uchun 20 tadan kamida 18 ta to'g'ri javob kerak. Demak, xatolar uchun joy: 20 − 18 = 2. Bu juda kam, shuning uchun har bir mavzuni tushunib o'tish muhim.",
+        "en": "To pass you need at least 18 correct out of 20. So the room for mistakes is 20 − 18 = 2. That is very little, which is why understanding every topic matters."
+      }
+    },
+    "practice": [
+      {
+        "id": "m00-l01-q01",
+        "prompt": { "uz": "Nazariy imtihonda nechta savol bor?", "en": "How many questions are in the theory exam?" },
+        "options": [
+          { "text": { "uz": "10", "en": "10" }, "correct": false, "why": { "uz": "10 ta savol — bu Rulda modul testi, imtihon emas.", "en": "10 questions is a Rulda module quiz, not the exam." } },
+          { "text": { "uz": "20", "en": "20" }, "correct": true, "why": { "uz": "To'g'ri: imtihonda 20 ta savol.", "en": "Right: the exam has 20 questions." } },
+          { "text": { "uz": "40", "en": "40" }, "correct": false, "why": { "uz": "Ikki baravar ko'p. Imtihonda 20 ta savol.", "en": "Twice too many. The exam has 20 questions." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q02",
+        "prompt": { "uz": "Imtihonga qancha vaqt beriladi?", "en": "How much time do you get for the exam?" },
+        "options": [
+          { "text": { "uz": "15 daqiqa", "en": "15 minutes" }, "correct": false, "why": { "uz": "Kamroq aytdingiz. 25 daqiqa beriladi.", "en": "Too short. You get 25 minutes." } },
+          { "text": { "uz": "25 daqiqa", "en": "25 minutes" }, "correct": true, "why": { "uz": "To'g'ri: 20 ta savolga 25 daqiqa.", "en": "Right: 25 minutes for 20 questions." } },
+          { "text": { "uz": "Vaqt cheklanmagan", "en": "Unlimited" }, "correct": false, "why": { "uz": "Vaqt cheklangan — 25 daqiqa. Shuning uchun vaqtni boshqarishni o'rganamiz.", "en": "Time is limited to 25 minutes. That's why we practise time management." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q03",
+        "prompt": { "uz": "O'tish uchun kamida nechta to'g'ri javob kerak?", "en": "What is the minimum number of correct answers to pass?" },
+        "options": [
+          { "text": { "uz": "14", "en": "14" }, "correct": false, "why": { "uz": "Bu juda kam. Kerak bo'lgani — 18.", "en": "Far too few. You need 18." } },
+          { "text": { "uz": "18", "en": "18" }, "correct": true, "why": { "uz": "To'g'ri: 20 tadan 18 ta.", "en": "Right: 18 out of 20." } },
+          { "text": { "uz": "20", "en": "20" }, "correct": false, "why": { "uz": "Hammasini to'g'ri qilish shart emas — ikkita xato mumkin.", "en": "You don't need a perfect score — two mistakes are allowed." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q04",
+        "prompt": { "uz": "Bitta savolga o'rtacha qancha vaqt to'g'ri keladi?", "en": "On average, how much time do you have per question?" },
+        "options": [
+          { "text": { "uz": "Taxminan 30 soniya", "en": "About 30 seconds" }, "correct": false, "why": { "uz": "Bundan ko'proq: 25 × 60 ÷ 20 = 75 soniya.", "en": "More than that: 25 × 60 ÷ 20 = 75 seconds." } },
+          { "text": { "uz": "Taxminan 75 soniya", "en": "About 75 seconds" }, "correct": true, "why": { "uz": "To'g'ri: 1500 soniya ÷ 20 savol = 75 soniya.", "en": "Right: 1,500 seconds ÷ 20 questions = 75 seconds." } },
+          { "text": { "uz": "Taxminan 3 daqiqa", "en": "About 3 minutes" }, "correct": false, "why": { "uz": "3 daqiqadan 20 ta savol — 60 daqiqa bo'lardi. Bizda esa 25 daqiqa.", "en": "3 minutes each would be 60 minutes in total. You have 25." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q05",
+        "prompt": { "uz": "Bitta qayta topshirish taxminan qancha turadi?", "en": "Roughly how much does one retake cost?" },
+        "options": [
+          { "text": { "uz": "Bepul", "en": "Nothing" }, "correct": false, "why": { "uz": "Afsuski, yo'q. Har bir qayta topshirish pul turadi.", "en": "Sadly not. Every retake is paid." } },
+          { "text": { "uz": "Taxminan 160 000 so'm", "en": "About 160,000 so'm" }, "correct": false, "why": { "uz": "O'n baravar kam aytdingiz: taxminan 1,6 million so'm.", "en": "Ten times too low: it's about 1.6 million so'm." } },
+          { "text": { "uz": "Taxminan 1,6 million so'm", "en": "About 1.6 million so'm" }, "correct": true, "why": { "uz": "To'g'ri. Shuning uchun birinchi urinishdayoq o'tish katta tejamdir.", "en": "Right. That's why passing first time saves a lot." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q06",
+        "prompt": { "uz": "Qaysi sanadan boshlab nazariyani mustaqil o'rganish mumkin?", "en": "From what date may you study the theory on your own?" },
+        "options": [
+          { "text": { "uz": "2026-yil 1-fevral", "en": "1 February 2026" }, "correct": true, "why": { "uz": "To'g'ri: 2026-yil 1-fevraldan.", "en": "Right: from 1 February 2026." } },
+          { "text": { "uz": "2025-yil 1-sentabr", "en": "1 September 2025" }, "correct": false, "why": { "uz": "Yo'q, o'zgarish 2026-yil 1-fevraldan kuchga kirgan.", "en": "No, the change took effect on 1 February 2026." } },
+          { "text": { "uz": "Hali ruxsat yo'q", "en": "It isn't allowed yet" }, "correct": false, "why": { "uz": "Ruxsat bor — 2026-yil 1-fevraldan beri.", "en": "It is allowed — since 1 February 2026." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q07",
+        "prompt": { "uz": "Rasmli savolni qanday o'qish to'g'ri?", "en": "What is the right way to read a picture question?" },
+        "options": [
+          { "text": { "uz": "Avval javoblarni o'qib, rasmga qaramaslik", "en": "Read the answers first and skip the picture" }, "correct": false, "why": { "uz": "Rasmda eng muhim ma'lumot bor: belgilar, chiziqlar, boshqa mashinalar.", "en": "The picture holds the key facts: signs, markings, other cars." } },
+          { "text": { "uz": "Rasmga o'z mashinangiz o'rnidan qarash", "en": "Look at it from your own car's point of view" }, "correct": true, "why": { "uz": "To'g'ri: \"men qayerdaman, qayerga ketyapman, kim o'ngimda?\" deb so'rang.", "en": "Right: ask \"where am I, where am I going, who is on my right?\"" } },
+          { "text": { "uz": "Eng uzun javobni tanlash", "en": "Pick the longest answer" }, "correct": false, "why": { "uz": "Bu taxmin, qoida emas. Imtihon tuzuvchilar bu hiylani bilishadi.", "en": "That's a guess, not a rule. Exam writers know this trick." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q08",
+        "prompt": { "uz": "Bitta savolda to'xtab qoldingiz va vaqt ketyapti. Nima qilish kerak?", "en": "You're stuck on one question and time is running. What should you do?" },
+        "options": [
+          { "text": { "uz": "Topguncha shu savolda qolish", "en": "Stay on it until you're sure" }, "correct": false, "why": { "uz": "Bitta savol uchun boshqa bir nechta savolni yo'qotish mumkin.", "en": "You could lose several other questions for the sake of one." } },
+          { "text": { "uz": "Noto'g'ri javoblarni chiqarib tashlab, eng ehtimolini tanlash va davom etish", "en": "Rule out the wrong answers, pick the likeliest and move on" }, "correct": true, "why": { "uz": "To'g'ri: o'rtacha 75 soniyadan oshirmang.", "en": "Right: try not to go much over 75 seconds." } },
+          { "text": { "uz": "Imtihonni to'xtatish", "en": "Stop the exam" }, "correct": false, "why": { "uz": "Bu urinishni yo'qotish degani. Davom eting.", "en": "That throws the attempt away. Keep going." } }
+        ]
+      },
+      {
+        "id": "m00-l01-q09",
+        "prompt": { "uz": "Rulda sinov imtihonida nechta savol bor?", "en": "How many questions are in a Rulda mock exam?" },
+        "options": [
+          { "text": { "uz": "10", "en": "10" }, "correct": false, "why": { "uz": "10 ta — bu modul testi. Sinov imtihoni haqiqiysidek: 20 ta.", "en": "10 is a module quiz. A mock exam matches the real one: 20." } },
+          { "text": { "uz": "20", "en": "20" }, "correct": true, "why": { "uz": "To'g'ri: haqiqiy imtihondagidek 20 ta, barcha modullardan aralash.", "en": "Right: 20, like the real exam, mixed from every module." } },
+          { "text": { "uz": "31", "en": "31" }, "correct": false, "why": { "uz": "31 — bu kursdagi darslar soni.", "en": "31 is the number of lessons in the course." } }
+        ]
+      }
+    ],
+    "memoryAid": {
+      "phrase": { "uz": "20 – 25 – 18", "en": "20 – 25 – 18" },
+      "text": {
+        "uz": "Yigirma savol, yigirma besh daqiqa, o'n sakkiz to'g'ri. Uchala raqam ham 20 atrofida — esda qolishi oson.",
+        "en": "Twenty questions, twenty-five minutes, eighteen right. All three numbers sit around 20, so they're easy to remember."
+      }
+    },
+    "recap": [
+      { "uz": "Imtihon: 20 ta savol, 25 daqiqa, kamida 18 ta to'g'ri javob.", "en": "The exam: 20 questions, 25 minutes, at least 18 correct." },
+      { "uz": "Har bir qayta topshirish taxminan 1,6 million so'm turadi.", "en": "Each retake costs about 1.6 million so'm." },
+      { "uz": "Har bir savolga taxminan 75 soniya — bittasiga yopishib qolmang.", "en": "About 75 seconds per question — don't get stuck on one." },
+      { "uz": "Yodlamang, tushuning: imtihonda rasm yangi bo'lishi mumkin.", "en": "Understand, don't memorise: the exam picture may be new." }
+    ]
+  }
+}

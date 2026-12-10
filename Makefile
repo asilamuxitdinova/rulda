@@ -3,11 +3,12 @@
 #   make install   install frontend dependencies (once, or after package.json changes)
 #   make dev       backend + Vue dev server with hot reload -> http://127.0.0.1:5173
 #   make start     production-like: built site served by Go  -> http://127.0.0.1:8090
-#   make test      backend vet + tests, and a frontend build check
+#   make test      content check, backend vet + tests, and a frontend build check
+#   make validate  check lesson content in content/ against the lesson format
 #   make build     backend binary (backend/bin/rulda-api) + site (frontend/dist)
 #   make clean     remove build output
 
-.PHONY: install dev dev-backend dev-frontend start build build-backend build-frontend test clean
+.PHONY: install dev dev-backend dev-frontend start build build-backend build-frontend test validate clean
 
 install:
 	cd frontend && npm install
@@ -33,11 +34,14 @@ build: build-backend build-frontend
 build-backend:
 	$(MAKE) -C backend build
 
-build-frontend: frontend/node_modules
+build-frontend: frontend/node_modules validate
 	cd frontend && npm run build
 
 test: build-frontend
 	$(MAKE) -C backend test
+
+validate:
+	node content/validate.mjs
 
 clean:
 	$(MAKE) -C backend clean

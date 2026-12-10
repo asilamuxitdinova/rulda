@@ -1,0 +1,276 @@
+{
+  "id": "m04-l01",
+  "module": "m04",
+  "order": 1,
+  "minutes": 12,
+  "title": { "uz": "Teng ahamiyatli yo'llar chorrahasi", "en": "Equal-priority intersections" },
+  "ruleRefs": [
+    {
+      "clause": null,
+      "verified": false,
+      "topic": { "uz": "Tartibga solinmagan teng ahamiyatli yo'llar chorrahasida o'ngdan yaqinlashayotganga yo'l berish", "en": "Giving way to the right at unregulated equal-priority intersections" }
+    },
+    {
+      "clause": null,
+      "verified": false,
+      "topic": { "uz": "Chapga burilish va qayrilishda qarama-qarshi transportga yo'l berish", "en": "Giving way to oncoming traffic when turning left or making a U-turn" }
+    },
+    {
+      "clause": null,
+      "verified": false,
+      "topic": { "uz": "Teng ahamiyatli yo'llarda tramvayning ustunligi", "en": "Tram priority on equal-priority roads" }
+    }
+  ],
+  "steps": {
+    "hook": {
+      "scene": {
+        "type": "crossroads",
+        "vehicles": [
+          { "from": "south", "turn": "straight", "you": true },
+          { "from": "east", "turn": "straight" },
+          { "from": "west", "turn": "straight" },
+          { "from": "north", "turn": "left" }
+        ]
+      },
+      "text": {
+        "uz": "Svetofor yo'q. Belgi yo'q. To'rt tomondan mashinalar. Kim birinchi o'tadi? Javob bitta qisqa iborada: \"o'ngdagi — oldinda\". Bugun uni qachon va qanday qo'llashni o'rganamiz.",
+        "en": "No traffic lights. No signs. Cars from all four sides. Who goes first? The answer fits in one short phrase: \"the one on the right goes first\". Today we learn when and how to use it."
+      }
+    },
+    "teach": [
+      {
+        "heading": { "uz": "Teng ahamiyatli chorraha nima", "en": "What an equal-priority intersection is" },
+        "body": {
+          "uz": "Bu — tartibga solinmagan chorraha (svetofor ishlamayapti yoki sariq miltillayapti, tartibga soluvchi yo'q), unda ustuvorlik belgilari ham yo'q. Hech bir yo'l asosiy emas — yo'llar teng.",
+          "en": "It's an unregulated intersection (no working lights or only flashing yellow, no traffic controller) with no priority signs. Neither road is the main road — the roads are equal."
+        },
+        "points": [
+          { "uz": "Svetofor yo'q, o'chiq yoki sariq miltillayapti.", "en": "No traffic light, or it's off or flashing yellow." },
+          { "uz": "\"Asosiy yo'l\" yoki \"Yo'l bering\" belgilari yo'q.", "en": "No \"main road\" or \"give way\" signs." }
+        ]
+      },
+      {
+        "heading": { "uz": "Asosiy qoida: o'ngdagiga yo'l bering", "en": "The core rule: give way to the right" },
+        "scene": {
+          "type": "crossroads",
+          "vehicles": [
+            { "from": "south", "turn": "straight", "you": true },
+            { "from": "east", "turn": "straight" }
+          ]
+        },
+        "body": {
+          "uz": "Teng ahamiyatli yo'llar chorrahasida relssiz transport vositasining haydovchisi o'ng tomondan yaqinlashayotgan transport vositalariga yo'l berishi shart. Rasmga o'z mashinangiz o'rnidan qarang: o'ng qo'lingiz qaysi tomonni ko'rsatsa, o'sha tomondan kelayotgan mashina birinchi o'tadi.",
+          "en": "At an intersection of equal roads, the driver of a trackless vehicle must give way to vehicles approaching from the right. Look at the picture from your own seat: whichever side your right hand points to, the car coming from there goes first."
+        }
+      },
+      {
+        "heading": { "uz": "Chapga burilish: qarama-qarshidagiga yo'l bering", "en": "Turning left: give way to oncoming traffic" },
+        "scene": {
+          "type": "crossroads",
+          "vehicles": [
+            { "from": "south", "turn": "left", "you": true },
+            { "from": "north", "turn": "straight" }
+          ]
+        },
+        "body": {
+          "uz": "Chapga burilayotganda yoki qayrilayotganda qarama-qarshi yo'nalishdan to'g'riga yoki o'ngga ketayotgan transport vositalariga yo'l berasiz. Qarama-qarshidagi mashina sizning o'ngingizda emas, lekin bu qoida baribir ishlaydi.",
+          "en": "When turning left or making a U-turn, give way to oncoming vehicles going straight or turning right. The oncoming car isn't on your right, but this rule applies anyway."
+        }
+      },
+      {
+        "heading": { "uz": "Tramvay — alohida holat", "en": "Trams are a special case" },
+        "scene": {
+          "type": "crossroads",
+          "tram": "ew",
+          "vehicles": [
+            { "from": "south", "turn": "straight", "you": true },
+            { "from": "west", "turn": "straight", "kind": "tram" }
+          ]
+        },
+        "body": {
+          "uz": "Teng ahamiyatli yo'llarda tramvay harakat yo'nalishidan qat'i nazar relssiz transport vositalaridan ustun. Tramvay chapdan kelsa ham, u birinchi o'tadi.",
+          "en": "On equal roads a tram has priority over trackless vehicles whatever its direction. Even if the tram comes from your left, it goes first."
+        }
+      },
+      {
+        "heading": { "uz": "Burilishda piyodalar", "en": "Pedestrians when you turn" },
+        "scene": {
+          "type": "crossroads",
+          "pedestrians": "east",
+          "vehicles": [
+            { "from": "south", "turn": "right", "you": true }
+          ]
+        },
+        "body": {
+          "uz": "O'ngga yoki chapga burilayotganda, siz burilayotgan yo'lning qatnov qismini kesib o'tayotgan piyodalarga yo'l berasiz.",
+          "en": "When turning right or left, give way to pedestrians crossing the carriageway of the road you are turning into."
+        }
+      }
+    ],
+    "example": {
+      "id": "m04-l01-ex",
+      "scene": {
+        "type": "crossroads",
+        "vehicles": [
+          { "from": "south", "turn": "straight", "you": true },
+          { "from": "east", "turn": "straight", "label": "A" }
+        ]
+      },
+      "prompt": {
+        "uz": "Teng ahamiyatli yo'llar chorrahasi. Siz to'g'riga ketyapsiz, A mashina o'ng tomondan to'g'riga kelyapti. Kim birinchi o'tadi?",
+        "en": "Equal-priority intersection. You're going straight; car A comes from your right, also going straight. Who goes first?"
+      },
+      "options": [
+        { "text": { "uz": "Men", "en": "Me" }, "correct": false, "why": { "uz": "A sizning o'ng tomoningizda — siz yo'l berasiz.", "en": "A is on your right — you give way." } },
+        { "text": { "uz": "A mashina", "en": "Car A" }, "correct": true, "why": { "uz": "To'g'ri: o'ngdagi — oldinda.", "en": "Right: the one on the right goes first." } },
+        { "text": { "uz": "Kim chorrahaga birinchi yetib kelsa", "en": "Whoever reaches the intersection first" }, "correct": false, "why": { "uz": "Qoidalarda \"birinchi kelgan\" tamoyili yo'q. O'ngdagi birinchi o'tadi.", "en": "The rules have no \"first come\" principle. The one on the right goes first." } }
+      ],
+      "walkthrough": {
+        "uz": "1) Chorrahani aniqlang: svetofor yo'q, belgi yo'q — teng ahamiyatli. 2) O'zingizni toping: siz pastdan yuqoriga ketyapsiz. 3) O'ng qo'lingiz o'ngga — sharqqa ko'rsatadi. A aynan o'sha tomondan kelyapti. Demak, A birinchi, siz keyin.",
+        "en": "1) Identify the junction: no lights, no signs — equal priority. 2) Find yourself: you're driving from the bottom up. 3) Your right hand points east. Car A is coming from exactly there. So A goes first, then you."
+      }
+    },
+    "practice": [
+      {
+        "id": "m04-l01-q01",
+        "scene": {
+          "type": "crossroads",
+          "vehicles": [
+            { "from": "south", "turn": "straight", "you": true },
+            { "from": "west", "turn": "straight", "label": "A" }
+          ]
+        },
+        "prompt": { "uz": "Siz to'g'riga, A chap tomondan to'g'riga ketyapti. Kim birinchi?", "en": "You go straight; car A comes from your left, going straight. Who goes first?" },
+        "options": [
+          { "text": { "uz": "Men", "en": "Me" }, "correct": true, "why": { "uz": "To'g'ri: siz A ning o'ng tomonidasiz, shuning uchun A sizga yo'l beradi.", "en": "Right: you're on A's right, so A gives way to you." } },
+          { "text": { "uz": "A mashina", "en": "Car A" }, "correct": false, "why": { "uz": "A chapdan kelyapti. O'ngdagi birinchi o'tadi — bu holda siz.", "en": "A comes from your left. The one on the right goes first — that's you here." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q02",
+        "scene": {
+          "type": "crossroads",
+          "vehicles": [
+            { "from": "south", "turn": "left", "you": true },
+            { "from": "north", "turn": "straight", "label": "A" }
+          ]
+        },
+        "prompt": { "uz": "Siz chapga burilyapsiz, A qarama-qarshi tomondan to'g'riga ketyapti. Kim birinchi?", "en": "You're turning left; car A comes from the opposite direction going straight. Who goes first?" },
+        "options": [
+          { "text": { "uz": "Men", "en": "Me" }, "correct": false, "why": { "uz": "Chapga burilayotgan haydovchi qarama-qarshidan to'g'riga ketayotganga yo'l beradi.", "en": "A driver turning left gives way to oncoming traffic going straight." } },
+          { "text": { "uz": "A mashina", "en": "Car A" }, "correct": true, "why": { "uz": "To'g'ri: chapga burilganda qarama-qarshidagiga yo'l berasiz.", "en": "Right: turning left, you give way to oncoming traffic." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q03",
+        "scene": {
+          "type": "crossroads",
+          "vehicles": [
+            { "from": "south", "turn": "right", "you": true },
+            { "from": "north", "turn": "left", "label": "A" }
+          ]
+        },
+        "prompt": { "uz": "Siz o'ngga burilyapsiz, A qarama-qarshi tomondan chapga burilyapti. Ikkalangiz bir yo'lga chiqasiz. Kim birinchi?", "en": "You're turning right; oncoming car A is turning left. You both end up on the same road. Who goes first?" },
+        "options": [
+          { "text": { "uz": "Men", "en": "Me" }, "correct": true, "why": { "uz": "To'g'ri: A chapga burilyapti, shuning uchun u qarama-qarshidan o'ngga ketayotgan sizga yo'l beradi.", "en": "Right: A is turning left, so A gives way to you, the oncoming car turning right." } },
+          { "text": { "uz": "A mashina", "en": "Car A" }, "correct": false, "why": { "uz": "Chapga buriluvchi — A. U yo'l beradi.", "en": "The left-turner is A, so A gives way." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q04",
+        "scene": {
+          "type": "crossroads",
+          "tram": "ew",
+          "vehicles": [
+            { "from": "south", "turn": "straight", "you": true },
+            { "from": "west", "turn": "straight", "kind": "tram" }
+          ]
+        },
+        "prompt": { "uz": "Teng ahamiyatli yo'llar. Siz to'g'riga ketyapsiz, chap tomondan tramvay kelyapti. Kim birinchi?", "en": "Equal roads. You're going straight; a tram approaches from your left. Who goes first?" },
+        "options": [
+          { "text": { "uz": "Men, chunki tramvay chapda", "en": "Me, because the tram is on my left" }, "correct": false, "why": { "uz": "\"O'ngdagi oldinda\" qoidasi relssiz transport uchun. Tramvay yo'nalishidan qat'i nazar ustun.", "en": "\"Right goes first\" is for trackless vehicles. A tram has priority whatever its direction." } },
+          { "text": { "uz": "Tramvay", "en": "The tram" }, "correct": true, "why": { "uz": "To'g'ri: teng ahamiyatli yo'llarda tramvay doim ustun.", "en": "Right: on equal roads the tram always has priority." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q05",
+        "scene": {
+          "type": "crossroads",
+          "pedestrians": "east",
+          "vehicles": [
+            { "from": "south", "turn": "right", "you": true }
+          ]
+        },
+        "prompt": { "uz": "Siz o'ngga burilyapsiz. Siz burilayotgan yo'lni piyodalar kesib o'tyapti. Nima qilasiz?", "en": "You're turning right. Pedestrians are crossing the road you're turning into. What do you do?" },
+        "options": [
+          { "text": { "uz": "Signal berib, o'taman", "en": "Sound the horn and go" }, "correct": false, "why": { "uz": "Burilishda piyodalarga yo'l berish shart. Signal ustunlik bermaydi.", "en": "When turning you must give way to pedestrians. The horn gives no priority." } },
+          { "text": { "uz": "Piyodalarga yo'l beraman", "en": "Give way to the pedestrians" }, "correct": true, "why": { "uz": "To'g'ri: ular o'tib bo'lgach, burilishni davom ettirasiz.", "en": "Right: finish your turn once they've crossed." } },
+          { "text": { "uz": "Ularning orasidan sekin o'taman", "en": "Slowly weave between them" }, "correct": false, "why": { "uz": "Bu piyodalarga xalaqit beradi va xavfli.", "en": "That gets in the pedestrians' way and is dangerous." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q06",
+        "scene": {
+          "type": "crossroads",
+          "vehicles": [
+            { "from": "south", "turn": "left", "you": true },
+            { "from": "north", "turn": "right", "label": "A" }
+          ]
+        },
+        "prompt": { "uz": "Siz chapga burilyapsiz, A qarama-qarshidan o'ngga burilyapti. Kim birinchi?", "en": "You're turning left; oncoming car A is turning right. Who goes first?" },
+        "options": [
+          { "text": { "uz": "Men", "en": "Me" }, "correct": false, "why": { "uz": "Chapga buriluvchi qarama-qarshidan o'ngga ketayotganga ham yo'l beradi.", "en": "A left-turner also gives way to oncoming traffic turning right." } },
+          { "text": { "uz": "A mashina", "en": "Car A" }, "correct": true, "why": { "uz": "To'g'ri: qarama-qarshidan to'g'riga yoki o'ngga ketayotganlar birinchi.", "en": "Right: oncoming traffic going straight or right goes first." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q07",
+        "scene": {
+          "type": "crossroads",
+          "vehicles": [
+            { "from": "south", "turn": "straight", "you": true },
+            { "from": "east", "turn": "straight", "label": "A" },
+            { "from": "west", "turn": "straight", "label": "B" }
+          ]
+        },
+        "prompt": { "uz": "Uchala mashina to'g'riga ketyapti. O'tish tartibi qanday?", "en": "All three cars go straight. In what order do they pass?" },
+        "options": [
+          { "text": { "uz": "Men, A, B", "en": "Me, A, B" }, "correct": false, "why": { "uz": "A sizning o'ngingizda — siz undan oldin o'ta olmaysiz.", "en": "A is on your right — you can't go before A." } },
+          { "text": { "uz": "A, men, B", "en": "A, me, B" }, "correct": true, "why": { "uz": "To'g'ri: A ning o'ngi bo'sh — u birinchi. Siz B ning o'ngidasiz — siz ikkinchi. B oxirgi.", "en": "Right: A has no one on its right, so A goes first. You're on B's right, so you're second. B goes last." } },
+          { "text": { "uz": "B, men, A", "en": "B, me, A" }, "correct": false, "why": { "uz": "Teskari tartib: B chapda turibdi, u hammaga yo'l beradi.", "en": "That's backwards: B is on the left and gives way to everyone." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q08",
+        "prompt": { "uz": "\"O'ngdagiga yo'l ber\" qoidasi qachon qo'llanadi?", "en": "When does the \"give way to the right\" rule apply?" },
+        "options": [
+          { "text": { "uz": "Har qanday chorrahada", "en": "At every intersection" }, "correct": false, "why": { "uz": "Svetofor, tartibga soluvchi yoki ustuvorlik belgilari bo'lsa, ular hal qiladi.", "en": "Where there are lights, a controller or priority signs, they decide." } },
+          { "text": { "uz": "Teng ahamiyatli yo'llarning tartibga solinmagan chorrahasida", "en": "At unregulated intersections of equal roads" }, "correct": true, "why": { "uz": "To'g'ri: na svetofor, na belgi bo'lmaganda.", "en": "Right: when there are neither lights nor signs." } },
+          { "text": { "uz": "Faqat svetofor yashil bo'lganda", "en": "Only on a green light" }, "correct": false, "why": { "uz": "Ishlayotgan svetoforda tartibni svetofor belgilaydi.", "en": "At a working light, the light sets the order." } }
+        ]
+      },
+      {
+        "id": "m04-l01-q09",
+        "prompt": { "uz": "Siz hovlidan (yondosh hududdan) yo'lga chiqyapsiz. O'ng tomoningizda hech kim yo'q, chapdan mashina kelyapti. Kim birinchi?", "en": "You're pulling out of a yard (an adjacent area) onto the road. Nobody is on your right; a car comes from your left. Who goes first?" },
+        "options": [
+          { "text": { "uz": "Men, chunki u chapda", "en": "Me, because it's on my left" }, "correct": false, "why": { "uz": "Hovlidan chiqish chorraha emas, \"o'ngdagi oldinda\" bu yerda ishlamaydi.", "en": "Leaving a yard isn't an intersection, so \"right goes first\" doesn't apply." } },
+          { "text": { "uz": "Yo'ldagi mashina", "en": "The car on the road" }, "correct": true, "why": { "uz": "To'g'ri: yondosh hududdan chiqayotgan haydovchi yo'ldagi barcha transport va piyodalarga yo'l beradi.", "en": "Right: a driver leaving an adjacent area gives way to all vehicles and pedestrians on the road." } }
+        ]
+      }
+    ],
+    "memoryAid": {
+      "phrase": { "uz": "O'ngdagi — oldinda. Chapga buriluvchi — kutadi. Tramvay — doim birinchi.", "en": "Right goes first. Left-turner waits. Tram always first." },
+      "text": {
+        "uz": "Rasmga qarab uch savol bering: 1) Tramvay bormi? 2) Kim chapga burilyapti? 3) Kimning o'ngi bo'sh? Shu tartibda javob bersangiz, navbat o'zi chiqadi.",
+        "en": "Look at the picture and ask three questions: 1) Is there a tram? 2) Who is turning left? 3) Whose right side is clear? Answer them in that order and the queue sorts itself out."
+      }
+    },
+    "recap": [
+      { "uz": "Teng ahamiyatli chorraha: svetofor ishlamaydi va ustuvorlik belgilari yo'q.", "en": "Equal-priority intersection: no working lights and no priority signs." },
+      { "uz": "O'ng tomondan yaqinlashayotganga yo'l bering.", "en": "Give way to traffic approaching from the right." },
+      { "uz": "Chapga burilsangiz, qarama-qarshidan to'g'riga va o'ngga ketayotganlarga yo'l bering.", "en": "Turning left, give way to oncoming traffic going straight or right." },
+      { "uz": "Teng yo'llarda tramvay yo'nalishidan qat'i nazar ustun.", "en": "On equal roads a tram has priority whatever its direction." },
+      { "uz": "Burilishda piyodalarga, hovlidan chiqishda esa hammaga yo'l bering.", "en": "Give way to pedestrians when turning, and to everyone when leaving a yard." }
+    ]
+  }
+}

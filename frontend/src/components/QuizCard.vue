@@ -128,7 +128,8 @@ function optionState(id) {
         That's how a mistake turns into understanding.
       </p>
       <div class="row">
-        <a href="#join" class="btn btn-sun btn-small">Join the pilot</a>
+        <a href="#/learn/m04-l01" class="btn btn-sun btn-small">Try the full lesson →</a>
+        <a href="#join" class="btn btn-ghost btn-small">Join the pilot</a>
         <button class="btn btn-ghost btn-small" @click="restart">Start over</button>
       </div>
     </div>
