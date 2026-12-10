@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rulda — Learn the rules, not just the answers</title>
+  <meta name="description" content="Rulda is a driving theory app for Uzbekistan: short lessons, an explanation for every answer, and a readiness score that tells you when to book the exam.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='15' y='15' width='70' height='70' rx='8' transform='rotate(45 50 50)' fill='%23f5c518'/><rect x='30' y='30' width='40' height='40' rx='4' transform='rotate(45 50 50)' fill='%23fff'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo" aria-label="Rulda home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Rulda
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#compare">Why Rulda</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#schools">For schools</a>
+      </nav>
+      <a href="#join" class="btn btn-small">Join the pilot</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Driving theory app · Uzbekistan</p>
+          <h1>Learn the rules, <span class="hl">not just the answers.</span></h1>
+          <p class="lead">Since February 2026 you can prepare for the driving theory exam on your own. Rulda gives you the lessons and the tests in one app, and explains every answer.</p>
+          <div class="hero-actions">
+            <a href="#join" class="btn">Join the free pilot</a>
+            <a href="#try" class="btn btn-ghost">Try a question ↓</a>
+          </div>
+          <p class="hero-note">In Uzbek (Latin and Cyrillic) and Russian · Categories A and B</p>
+        </div>
+
+        <!-- Interactive intersection -->
+        <div class="scene-card" id="try">
+          <div class="scene-head">
+            <span class="tag">Lesson 4 · Who goes first?</span>
+          </div>
+          <svg class="scene" viewBox="0 0 400 400" role="img" aria-labelledby="scene-title">
+            <title id="scene-title">An intersection. A blue car approaches from the left on the main road. An orange car approaches from the bottom and has a give-way sign.</title>
+            <rect width="400" height="400" fill="#cfe3c4"/>
+            <!-- roads -->
+            <rect x="0" y="150" width="400" height="100" fill="#3b4250"/>
+            <rect x="150" y="0" width="100" height="400" fill="#3b4250"/>
+            <!-- centre lines -->
+            <g stroke="#fff" stroke-width="3" stroke-dasharray="14 12" opacity=".85">
+              <line x1="0" y1="200" x2="140" y2="200"/>
+              <line x1="260" y1="200" x2="400" y2="200"/>
+              <line x1="200" y1="0" x2="200" y2="140"/>
+              <line x1="200" y1="260" x2="200" y2="400"/>
+            </g>
+            <!-- give-way line for the secondary road -->
+            <line x1="200" y1="256" x2="250" y2="256" stroke="#fff" stroke-width="3" stroke-dasharray="6 5"/>
+            <!-- main road sign (yellow diamond) -->
+            <g transform="translate(118 278)">
+              <line x1="0" y1="0" x2="0" y2="34" stroke="#6b7280" stroke-width="3"/>
+              <rect x="-13" y="-13" width="26" height="26" transform="rotate(45)" fill="#fff" stroke="#111" stroke-width="1"/>
+              <rect x="-9" y="-9" width="18" height="18" transform="rotate(45)" fill="#f5c518"/>
+            </g>
+            <!-- give way sign (inverted triangle) -->
+            <g transform="translate(282 284)">
+              <line x1="0" y1="0" x2="0" y2="34" stroke="#6b7280" stroke-width="3"/>
+              <polygon points="-16,-12 16,-12 0,14" fill="#fff" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+            </g>
+            <!-- blue car: main road, heading east -->
+            <g class="car car-blue" data-car="blue" tabindex="0" role="button" aria-label="Blue car">
+              <g class="car-body" transform="translate(40 206)">
+                <rect width="52" height="28" rx="7" fill="#2563eb"/>
+                <rect x="30" y="4" width="12" height="20" rx="3" fill="#bfdbfe"/>
+                <rect x="8" y="4" width="8" height="20" rx="2" fill="#bfdbfe" opacity=".7"/>
+              </g>
+            </g>
+            <!-- orange car: secondary road, heading north -->
+            <g class="car car-orange" data-car="orange" tabindex="0" role="button" aria-label="Orange car">
+              <g class="car-body" transform="translate(211 300)">
+                <rect width="28" height="52" rx="7" fill="#f97316"/>
+                <rect x="4" y="10" width="20" height="12" rx="3" fill="#fed7aa"/>
+                <rect x="4" y="36" width="20" height="8" rx="2" fill="#fed7aa" opacity=".7"/>
+              </g>
+            </g>
+          </svg>
+          <div class="scene-foot">
+            <p class="question" id="question">Which car goes first? <span>Tap a car.</span></p>
+            <div class="feedback" id="feedback" aria-live="polite" hidden></div>
+            <button class="btn btn-small btn-ghost" id="replay" hidden>Try again</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="section problem">
+      <div class="container">
+        <p class="eyebrow">The problem</p>
+        <h2>Today's free apps test you. They don't teach you.</h2>
+        <div class="problem-grid">
+          <blockquote class="quote">
+            <p>“The app showed me the correct answer, but it didn't explain why that car had priority.”</p>
+            <cite>Aziz, 19, college student. Failed his first theory exam.</cite>
+          </blockquote>
+          <ul class="stats">
+            <li>
+              <strong>18 / 20</strong>
+              <span>correct answers needed in 25 minutes. A 90% bar.</span>
+            </li>
+            <li>
+              <strong>1.6M so‘m</strong>
+              <span>for each retake stage since January 2026. The first attempt costs 1.5M.</span>
+            </li>
+            <li>
+              <strong>10–15 min</strong>
+              <span>to find an explanation for one confusing question, by learners' own account.</span>
+            </li>
+          </ul>
+        </div>
+        <p class="source">Sources: Unified Exam Center fees via Spot.uz (6 Jan 2026); exam format via UzNews.uz and osonprava.uz; time estimate from our learner interviews.</p>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>A complete theory course in your pocket</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Learn</h3>
+            <p>Five-minute lessons that build from road signs to intersections, with animated diagrams.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Practise</h3>
+            <p>Every question explains why the right answer is right, and why each wrong one is wrong.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Prove</h3>
+            <p>A readiness score from new, unseen scenarios, so you know you understand and don't just remember.</p>
+          </li>
+        </ol>
+
+        <div class="features">
+          <div class="feature">
+            <h3>Topic by topic</h3>
+            <p>Signs, markings, priority, overtaking and safety, in order.</p>
+          </div>
+          <div class="feature">
+            <h3>Interactive intersections</h3>
+            <p>Pick who goes first, then watch the traffic move.</p>
+          </div>
+          <div class="feature">
+            <h3>Mistake review</h3>
+            <p>Wrong answers come back with new pictures until you get them right.</p>
+          </div>
+          <div class="feature">
+            <h3>Readiness score</h3>
+            <p>Built from scenarios you haven't seen. It tells you when to book the exam.</p>
+          </div>
+          <div class="feature">
+            <h3>Exam-day mock test</h3>
+            <p>20 questions, 25 minutes, the real 18-of-20 pass mark.</p>
+          </div>
+          <div class="feature">
+            <h3>Your language</h3>
+            <p>Uzbek in Latin and Cyrillic script, and Russian.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="section alt" id="compare">
+      <div class="container">
+        <p class="eyebrow">Why Rulda</p>
+        <h2>Tests are everywhere. Courses aren't.</h2>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th scope="col">Option</th>
+                <th scope="col">Explains answers</th>
+                <th scope="col">Structured lessons</th>
+                <th scope="col">Tracks readiness</th>
+                <th scope="col">Cost</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Free test apps, Telegram bots</th>
+                <td>Often missing or very short</td>
+                <td class="no">No</td>
+                <td>Test scores only</td>
+                <td>Free, often with ads</td>
+              </tr>
+              <tr>
+                <th scope="row">YouTube, Google</th>
+                <td>One video at a time, hard to find</td>
+                <td class="no">No</td>
+                <td class="no">No</td>
+                <td>Free, but slow</td>
+              </tr>
+              <tr>
+                <th scope="row">Driving-school theory class</th>
+                <td>Yes, by a teacher</td>
+                <td>Yes, fixed schedule</td>
+                <td class="no">No</td>
+                <td>Bundled in course fee</td>
+              </tr>
+              <tr class="us">
+                <th scope="row">Rulda</th>
+                <td class="yes">Every option, instructor-checked</td>
+                <td class="yes">Full beginner course</td>
+                <td class="yes">Readiness score</td>
+                <td>Free core + Pass Pack</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <p class="eyebrow">Pricing</p>
+        <h2>Free to start, paid to pass</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="price">0 <small>so‘m</small></p>
+            <ul>
+              <li>Full question bank</li>
+              <li>First three lessons</li>
+              <li>One mock exam a day</li>
+            </ul>
+            <a href="#join" class="btn btn-ghost">Start free</a>
+          </div>
+          <div class="plan plan-featured">
+            <span class="badge">Most popular</span>
+            <h3>Pass Pack</h3>
+            <p class="price">99,000 <small>so‘m</small></p>
+            <ul>
+              <li>Every lesson and explanation</li>
+              <li>All interactive scenes</li>
+              <li>Readiness score</li>
+              <li>Unlimited mock exams</li>
+            </ul>
+            <a href="#join" class="btn">Get the Pass Pack</a>
+          </div>
+        </div>
+        <p class="callout">One retake stage costs 1.6M so‘m, about the price of 16 Pass Packs. If Rulda saves you one fail, it has paid for itself many times over.</p>
+      </div>
+    </section>
+
+    <!-- Schools -->
+    <section class="section alt" id="schools">
+      <div class="container schools">
+        <div>
+          <p class="eyebrow">For driving schools</p>
+          <h2>Teaching practical only? Let Rulda handle theory.</h2>
+          <p>Bundle Rulda into your course and see each student's progress and readiness before they sit the theory exam.</p>
+        </div>
+        <a href="#join" class="btn">Partner with us</a>
+      </div>
+    </section>
+
+    <!-- Waitlist -->
+    <section class="section join" id="join">
+      <div class="container join-inner">
+        <h2>Be one of our first 30 learners</h2>
+        <p>We're piloting Rulda with learners in Tashkent, starting with intersections, similar signs and overtaking. Leave your contact and we'll reach out.</p>
+        <form class="join-form" id="join-form" novalidate>
+          <label class="visually-hidden" for="contact">Phone number or Telegram username</label>
+          <input id="contact" name="contact" type="text" placeholder="Phone or @telegram" autocomplete="tel" required>
+          <button class="btn" type="submit">Join the pilot</button>
+        </form>
+        <p class="form-msg" id="form-msg" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo"><span class="logo-mark" aria-hidden="true"></span>Rulda</span>
+      <span>Made by Team 404 · Tashkent, 2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
